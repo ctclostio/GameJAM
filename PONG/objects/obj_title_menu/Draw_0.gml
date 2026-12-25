@@ -15,12 +15,13 @@ for ( var i = 0; i < op_length; i++){
 //draw_sprite_ext(sprite_index, image_index, x, y, _width/sprite_width, _height/sprite_height, 0, c_white, 1);
 var _title = "PONG";
 //draw_set_font(fnt_title);
+draw_set_color(c_white);
+draw_set_valign(fa_top);
+draw_set_halign(fa_left);
 draw_text(x - string_width(_title)/2, y - op_border*7, _title);
 
 //draw the options
 //draw_set_font(fnt_text);
-draw_set_valign(fa_top);
-draw_set_halign(fa_left);
 
 //text
 for ( var i = 0; i < op_length; i++){
